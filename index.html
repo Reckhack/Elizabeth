@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elizabeth AI Voice Chat</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.sh/@google/genai@^0.15.0"
+      }
+    }
+    </script>
+    <script type="module" src="index.tsx"></script>
+</head>
+<body>
+    <main id="chat-app-container">
+        <button id="voice-toggle" aria-label="Mute">
+            <svg id="voice-on-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+            <svg id="voice-off-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;"><line x1="1" y1="1" x2="23" y2="23"></line><path d="M9 9v3a3 3 0 0 0 5.12 2.12M15 9.34V4a3 3 0 0 0-5.94-.6"></path><path d="M17 16.95A7 7 0 0 1 5 12v-2m14 0v-2a7 7 0 0 0-11.21-5.5"></path></svg>
+        </button>
+
+        <div id="welcome-container" class="fade-in">
+            <div class="logo">E</div>
+            <h1>How can I help you today?</h1>
+            <div class="capabilities">
+                <div class="capability">
+                    <h3>Website Traffic & Calls</h3>
+                    <p>Integrate chatbots and voice recognition.</p>
+                </div>
+                <div class="capability">
+                    <h3>Email Automation</h3>
+                    <p>Generate content and schedule follow-ups.</p>
+                </div>
+                <div class="capability">
+                    <h3>Client Outreach</h3>
+                    <p>Handle CRM integration and lead scoring 24/7.</p>
+                </div>
+                <div class="capability">
+                    <h3>Continuous Learning</h3>
+                    <p>Ask me about my 'learning progress' or 'user feedback' to see a chart!</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="transcript-container" role="log" aria-live="polite">
+            <!-- Messages will be appended here -->
+        </div>
+
+        <div id="orb-container">
+            <button id="orb" aria-label="Start voice chat">
+                <div class="orb-wave"></div>
+                <div class="orb-pulse"></div>
+                <div class="orb-core"></div>
+            </button>
+        </div>
+
+        <div id="status-text" aria-live="assertive"></div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "Elizabeth AI Voice Chat",
+  "description": "A conversational AI assistant with a voice-centric interface inspired by ChatGPT, powered by Google Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
